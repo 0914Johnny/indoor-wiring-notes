@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>第五題 簡易昇降機控制｜室內配線丙級術科 1～10 題重點精華</title>
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body class="">
+<header class="top">
+  <a class="home" href="index.html">⚡ 室配丙 1～10 題</a><span class="where">第五題</span>
+</header>
+<div class="alert" role="note">⚠️ 術科考場不能帶手機，手機響就不及格，進場前關機交出</div>
+<p class="disclaimer">非官方資料，以技能檢定中心當年度公告的試題為準</p>
+<main>
+<article class="sheet question">
+<div class="face front">
+<p class="qno">第五題</p>
+<h1>簡易昇降機控制</h1>
+<p class="lead">按上升或下降，保持電驛 KR 會記住方向（放手也繼續）；到頂或到底碰到極限開關 LS 就自動停。</p>
+<figure class="diagram">
+<a href="img/q05.png"><img src="img/q05.png" alt="第五題 簡易昇降機控制 官方電路圖" width="2040" height="1590" style="--print-w: 206.5mm"></a>
+<figcaption>官方試題電路圖（附圖二）。點圖可開大圖，用兩指放大看線號。</figcaption>
+</figure>
+</div>
+<div class="face back">
+<p class="print-title">第五題　簡易昇降機控制</p>
+<p class="lead lead-back">按上升或下降，保持電驛 KR 會記住方向（放手也繼續）；到頂或到底碰到極限開關 LS 就自動停。</p>
+<section class="block key">
+<h2>必背重點</h2>
+<ol><li>主線路：NFB → MCF／MCR（交叉接）→ TH-RY → TB8 → TB1 → 馬達 1φ 3/4HP。</li><li>先按 PB3（<span class="pin">c-a</span>）：X 吸住並用 <span class="pin">1-3</span> 自保持；X <span class="pin">8-6</span> 閉合後，後面的上升、下降迴路才有電。</li><li>EMS 用 <span class="pin">c-b</span>；按下 EMS，X 放開，全部斷電。</li><li>上升：LS2（b）→ PB1（a）→ D-KR 的 b 接點 → U-KR 的 SC；到頂時 LS2（a）→ U-KR 的 RC（復歸）。</li><li>下降：LS1（b）→ PB2（a）→ U-KR 的 b 接點 → D-KR 的 SC；到底時 LS1（a）→ D-KR 的 RC。</li><li>U-KR 的 a 接點 → MCR <span class="pin">61-62</span> → MCF＋上升燈；D-KR 的 a 接點 → MCF <span class="pin">61-62</span> → MCR＋下降燈。</li><li>互鎖兩層：KR 的 b 接點（不能同時設定）、MC 的 <span class="pin">61-62</span>（不能同時吸）。</li><li>KR（保持電驛，11 腳）：SC 線圈 <span class="pin">2-10</span>、RC 線圈 <span class="pin">1-11</span>。</li><li>TH-RY <span class="pin">c-b</span> 串在控制電路的共同線上。</li></ol>
+</section>
+<section class="block check">
+<h2>送電後應該看到</h2>
+<ul><li>按 PB3：X 吸住。</li><li>按 PB1：MCF 吸住、上升燈亮，放手也繼續；碰到 LS2 停。</li><li>按 PB2：MCR 吸住、下降燈亮；碰到 LS1 停。</li><li>按 EMS、斷電或過載：昇降機停住；復電或復歸後再按 PB3，會繼續完成剛才沒做完的動作。</li></ul>
+</section>
+<section class="block warn">
+<h2>易錯點</h2>
+<ul><li>LS 的兩組接點用途不同：<span class="pin">c-b</span> 擋住同方向繼續走，<span class="pin">c-a</span> 讓 KR 復歸。</li><li>兩層互鎖漏接一層。</li></ul>
+</section>
+<section class="block notes" data-key="q05"><h2>筆記</h2><div class="notes-web"><p class="notes-hint">筆記只存在這支手機，清除瀏覽器資料會不見。</p><ul class="notes-list"></ul><label class="sr" for="note-q05">新增筆記</label><textarea id="note-q05" class="notes-input" rows="3" placeholder="寫下自己的提醒，例如：這題我常忘記接 E3"></textarea><button type="button" class="btn notes-add">新增筆記</button><p class="notes-msg" role="status"></p></div><div class="notes-paper" aria-hidden="true"><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div></div></section>
+<p class="print-foot"><span>⚠️ 術科考場不能帶手機，手機響就不及格，進場前關機交出</span>　｜　<span>非官方資料，以技能檢定中心當年度公告的試題為準</span>　｜　<span>更新 2026-12-06</span>　｜　<span>第五題 背面</span></p>
+</div>
+</article><p class="print-tools"><button type="button" class="btn" onclick="window.print()">🖨️ 列印這頁（B5 正反兩頁）</button><a href="print.html">或一次印全部</a><a href="print-a4.html">只有 A4 紙？印好再剪</a></p><p class="paper-notice"><b>⚠️ 列印注意事項：</b>紙張要選「JIS B5」：有些印表機把 B5 分成 JIS（182×257）和 ISO（176×250）兩種，請選 JIS B5，縮放選 100%。如果只有 ISO B5，內容會縮小大約 3%，不影響閱讀。</p><nav class="pager"><a href="q04.html">← 第四題</a><a href="q06.html">第六題 →</a></nav>
+</main>
+<footer class="site-footer"><p class="not-official">非官方資料，以技能檢定中心當年度公告的試題為準</p><p>試題版本：依試題編號 00700-930301-10（修訂日期 102 年 11 月 23 日、105 年 10 月 30 日）整理。</p><p>內容更新日期：2026-12-06</p><p>作者：Johnny Lin 林軒億</p><p class="offline-state" role="status"></p><div class="report"><img src="img/line-qr.svg" width="132" height="132" alt="LINE 回報 QR code"><p>發現錯誤請回報：<br><a href="https://line.me/ti/p/LGwGNJpxBQ" rel="noopener">加 LINE 告訴我</a></p></div></footer>
+</body>
+</html>

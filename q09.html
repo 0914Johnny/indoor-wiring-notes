@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>第九題 單相感應電動機瞬間停電再啟動｜室內配線丙級術科 1～10 題重點精華</title>
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body class="">
+<header class="top">
+  <a class="home" href="index.html">⚡ 室配丙 1～10 題</a><span class="where">第九題</span>
+</header>
+<div class="alert" role="note">⚠️ 術科考場不能帶手機，手機響就不及格，進場前關機交出</div>
+<p class="disclaimer">非官方資料，以技能檢定中心當年度公告的試題為準</p>
+<main>
+<article class="sheet question">
+<div class="face front">
+<p class="qno">第九題</p>
+<h1>單相感應電動機瞬間停電再啟動</h1>
+<p class="lead">運轉中短暫停電（按 PB2 模擬），只要在 TR 設定時間內恢復，馬達會自己再啟動；停電太久就不會。</p>
+<figure class="diagram">
+<a href="img/q09.png"><img src="img/q09.png" alt="第九題 單相感應電動機瞬間停電再啟動 官方電路圖" width="1955" height="1280" style="--print-w: 213.0mm"></a>
+<figcaption>官方試題電路圖（附圖二）。點圖可開大圖，用兩指放大看線號。</figcaption>
+</figure>
+</div>
+<div class="face back">
+<p class="print-title">第九題　單相感應電動機瞬間停電再啟動</p>
+<p class="lead lead-back">運轉中短暫停電（按 PB2 模擬），只要在 TR 設定時間內恢復，馬達會自己再啟動；停電太久就不會。</p>
+<section class="block key">
+<h2>必背重點</h2>
+<ol><li>主線路：NFB → MC → TH-RY → TB4 → TB1 → 馬達 3/4HP。</li><li>PB1 啟動：同一顆按鈕用兩組，<span class="pin">c-a</span> 啟動＋<span class="pin">c-b</span> 讓 X2 放開。</li><li>PB2 瞬間停電測試：<span class="pin">c-b</span>，串在 MC 線圈前。</li><li>PB3 停止：<span class="pin">c-a</span>，讓 X2 吸住並自保持。</li><li>TR 是斷電延遲型，時間設定 &lt; 5 秒。</li><li>自保持路徑：X2 <span class="pin">1-4</span> → TR <span class="pin">8-6</span> → MC <span class="pin">53-54</span> → PB2 → MC 線圈。</li><li>R：X1 <span class="pin">8-6</span>；G：MC <span class="pin">61-62</span>。</li></ol>
+</section>
+<section class="block check">
+<h2>送電後應該看到</h2>
+<ul><li>送電只亮 G＝正常。</li><li>按 PB1：MC 吸住，R 亮、G 熄。</li><li>短按 PB2 就放開：馬達停一下，自己再啟動。</li><li>按住 PB2 超過 TR 時間再放：馬達不會再啟動。</li><li>按 PB3：停機；要再按 PB1 才會啟動。</li><li>TH-RY 跳脫：馬達停，G 亮、R 熄；復歸後可重新啟動。</li></ul>
+</section>
+<section class="block warn">
+<h2>易錯點</h2>
+<ul><li>送電 G、R 都亮：X1 a 接點（<span class="pin">8-6</span>）短路或接成 b。</li><li>送電 MC 自己吸住：PB1 接成 <span class="pin">c-b</span>，或 MC <span class="pin">53-54</span> 接成 b。</li><li>按住 PB2 很久，放開還是會再啟動：TR 時間設太長，調到 &lt; 5 秒。</li></ul>
+</section>
+<section class="block notes" data-key="q09"><h2>筆記</h2><div class="notes-web"><p class="notes-hint">筆記只存在這支手機，清除瀏覽器資料會不見。</p><ul class="notes-list"></ul><label class="sr" for="note-q09">新增筆記</label><textarea id="note-q09" class="notes-input" rows="3" placeholder="寫下自己的提醒，例如：這題我常忘記接 E3"></textarea><button type="button" class="btn notes-add">新增筆記</button><p class="notes-msg" role="status"></p></div><div class="notes-paper" aria-hidden="true"><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div></div></section>
+<p class="print-foot"><span>⚠️ 術科考場不能帶手機，手機響就不及格，進場前關機交出</span>　｜　<span>非官方資料，以技能檢定中心當年度公告的試題為準</span>　｜　<span>更新 2026-12-06</span>　｜　<span>第九題 背面</span></p>
+</div>
+</article><p class="print-tools"><button type="button" class="btn" onclick="window.print()">🖨️ 列印這頁（B5 正反兩頁）</button><a href="print.html">或一次印全部</a><a href="print-a4.html">只有 A4 紙？印好再剪</a></p><p class="paper-notice"><b>⚠️ 列印注意事項：</b>紙張要選「JIS B5」：有些印表機把 B5 分成 JIS（182×257）和 ISO（176×250）兩種，請選 JIS B5，縮放選 100%。如果只有 ISO B5，內容會縮小大約 3%，不影響閱讀。</p><nav class="pager"><a href="q08.html">← 第八題</a><a href="q10.html">第十題 →</a></nav>
+</main>
+<footer class="site-footer"><p class="not-official">非官方資料，以技能檢定中心當年度公告的試題為準</p><p>試題版本：依試題編號 00700-930301-10（修訂日期 102 年 11 月 23 日、105 年 10 月 30 日）整理。</p><p>內容更新日期：2026-12-06</p><p>作者：Johnny Lin 林軒億</p><p class="offline-state" role="status"></p><div class="report"><img src="img/line-qr.svg" width="132" height="132" alt="LINE 回報 QR code"><p>發現錯誤請回報：<br><a href="https://line.me/ti/p/LGwGNJpxBQ" rel="noopener">加 LINE 告訴我</a></p></div></footer>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>第八題 單相感應電動機機械停車場控制｜室內配線丙級術科 1～10 題重點精華</title>
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body class="">
+<header class="top">
+  <a class="home" href="index.html">⚡ 室配丙 1～10 題</a><span class="where">第八題</span>
+</header>
+<div class="alert" role="note">⚠️ 術科考場不能帶手機，手機響就不及格，進場前關機交出</div>
+<p class="disclaimer">非官方資料，以技能檢定中心當年度公告的試題為準</p>
+<main>
+<article class="sheet question">
+<div class="face front">
+<p class="qno">第八題</p>
+<h1>單相感應電動機機械停車場控制</h1>
+<p class="lead">光電開關 PH 沒被擋住時才能操作：FWD 上升、REV 下降，到上下限自動停；有東西擋住 PH 就停止。</p>
+<figure class="diagram">
+<a href="img/q08.png"><img src="img/q08.png" alt="第八題 單相感應電動機機械停車場控制 官方電路圖" width="2135" height="1605" style="--print-w: 213.0mm"></a>
+<figcaption>官方試題電路圖（附圖二）。點圖可開大圖，用兩指放大看線號。</figcaption>
+</figure>
+</div>
+<div class="face back">
+<p class="print-title">第八題　單相感應電動機機械停車場控制</p>
+<p class="lead lead-back">光電開關 PH 沒被擋住時才能操作：FWD 上升、REV 下降，到上下限自動停；有東西擋住 PH 就停止。</p>
+<section class="block key">
+<h2>必背重點</h2>
+<ol><li>主線路：NFB → MCF／MCR（交叉接）→ TH-RY → TB9 → TB1 → 馬達 1φ 2HP。</li><li>開關：SK 啟動 <span class="pin">c-a</span>；EMS 緊急停止 <span class="pin">c-b</span>；FWD 上升 <span class="pin">c-a</span>；REV 下降 <span class="pin">c-a</span>。</li><li>總電路：X <span class="pin">1-3</span> → SK → EMS → 後面的上升、下降迴路。</li><li>上升：FWD ＋ MCF <span class="pin">53-54</span> → MCR <span class="pin">61-62</span> → UL <span class="pin">c-b</span> → UUL <span class="pin">c-b</span> → MCF 線圈，R2 並聯（圖上寫 RL2）。</li><li>下降：REV ＋ MCR <span class="pin">53-54</span> → MCF <span class="pin">61-62</span> → DL <span class="pin">c-b</span> → DDL <span class="pin">c-b</span> → MCR 線圈，R1 並聯（圖上寫 RL1）。</li><li>警示燈 R：MCF <span class="pin">83-84</span>、MCR <span class="pin">83-84</span> 並聯（任一台動就閃爍）。</li><li>光電開關 PH：電源接 220V 和 0V；PH 有兩組接點，一組接 X 線圈、一組接 BZ，照圖接。</li><li>TH-RY 只用 <span class="pin">c-b</span>，串在共同線上；這題過載不接 BZ。</li></ol>
+</section>
+<section class="block check">
+<h2>送電後應該看到</h2>
+<ul><li>NFB ON、PH 沒被擋住、SK ON：馬達不動作（等待操作）。</li><li>按 FWD：MCF 吸住，停車台上升，R2 亮、警示燈 R 閃爍；碰到 UL、UUL 停，R2、R 熄。</li><li>按 REV：MCR 吸住，停車台下降，R1 亮、警示燈 R 閃爍；碰到 DL、DDL 停，R1、R 熄。</li><li>運轉中過載、PH 被擋住、按 EMS 或 SK OFF：馬達停止。</li></ul>
+</section>
+<section class="block warn">
+<h2>易錯點</h2>
+<ul><li>UUL、DDL 是再上一層、再下一層的保險，和 UL、DL 要串在一起。</li><li>互鎖：上升迴路串 MCR <span class="pin">61-62</span>，下降迴路串 MCF <span class="pin">61-62</span>。</li></ul>
+</section>
+<section class="block notes" data-key="q08"><h2>筆記</h2><div class="notes-web"><p class="notes-hint">筆記只存在這支手機，清除瀏覽器資料會不見。</p><ul class="notes-list"></ul><label class="sr" for="note-q08">新增筆記</label><textarea id="note-q08" class="notes-input" rows="3" placeholder="寫下自己的提醒，例如：這題我常忘記接 E3"></textarea><button type="button" class="btn notes-add">新增筆記</button><p class="notes-msg" role="status"></p></div><div class="notes-paper" aria-hidden="true"><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div></div></section>
+<p class="print-foot"><span>⚠️ 術科考場不能帶手機，手機響就不及格，進場前關機交出</span>　｜　<span>非官方資料，以技能檢定中心當年度公告的試題為準</span>　｜　<span>更新 2026-12-06</span>　｜　<span>第八題 背面</span></p>
+</div>
+</article><p class="print-tools"><button type="button" class="btn" onclick="window.print()">🖨️ 列印這頁（B5 正反兩頁）</button><a href="print.html">或一次印全部</a><a href="print-a4.html">只有 A4 紙？印好再剪</a></p><p class="paper-notice"><b>⚠️ 列印注意事項：</b>紙張要選「JIS B5」：有些印表機把 B5 分成 JIS（182×257）和 ISO（176×250）兩種，請選 JIS B5，縮放選 100%。如果只有 ISO B5，內容會縮小大約 3%，不影響閱讀。</p><nav class="pager"><a href="q07.html">← 第七題</a><a href="q09.html">第九題 →</a></nav>
+</main>
+<footer class="site-footer"><p class="not-official">非官方資料，以技能檢定中心當年度公告的試題為準</p><p>試題版本：依試題編號 00700-930301-10（修訂日期 102 年 11 月 23 日、105 年 10 月 30 日）整理。</p><p>內容更新日期：2026-12-06</p><p>作者：Johnny Lin 林軒億</p><p class="offline-state" role="status"></p><div class="report"><img src="img/line-qr.svg" width="132" height="132" alt="LINE 回報 QR code"><p>發現錯誤請回報：<br><a href="https://line.me/ti/p/LGwGNJpxBQ" rel="noopener">加 LINE 告訴我</a></p></div></footer>
+</body>
+</html>

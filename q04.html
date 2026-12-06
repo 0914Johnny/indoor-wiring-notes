@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>第四題 兩部電動機自動交替運轉｜室內配線丙級術科 1～10 題重點精華</title>
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body class="">
+<header class="top">
+  <a class="home" href="index.html">⚡ 室配丙 1～10 題</a><span class="where">第四題</span>
+</header>
+<div class="alert" role="note">⚠️ 術科考場不能帶手機，手機響就不及格，進場前關機交出</div>
+<p class="disclaimer">非官方資料，以技能檢定中心當年度公告的試題為準</p>
+<main>
+<article class="sheet question">
+<div class="face front">
+<p class="qno">第四題</p>
+<h1>兩部電動機自動交替運轉</h1>
+<p class="lead">按 PB1 後，兩部馬達由限時電驛 TR1、TR2 計時，輪流運轉，直到按 PB2。</p>
+<figure class="diagram">
+<a href="img/q04.png"><img src="img/q04.png" alt="第四題 兩部電動機自動交替運轉 官方電路圖" width="2095" height="1580" style="--print-w: 213.0mm"></a>
+<figcaption>官方試題電路圖（附圖二）。點圖可開大圖，用兩指放大看線號。</figcaption>
+</figure>
+</div>
+<div class="face back">
+<p class="print-title">第四題　兩部電動機自動交替運轉</p>
+<p class="lead lead-back">按 PB1 後，兩部馬達由限時電驛 TR1、TR2 計時，輪流運轉，直到按 PB2。</p>
+<section class="block key">
+<h2>必背重點</h2>
+<ol><li>主線路：MC1 → TH-RY1 → 馬達 M1；MC2 → TH-RY2 → 馬達 M2（各 2HP）。</li><li>PB2 停止 <span class="pin">c-b</span>；PB1 啟動 <span class="pin">c-a</span>；X 用 <span class="pin">1-3</span> 自保持。</li><li>順序：MC1、TR1 一起動 → TR1 時間到 → MC2、TR2 動，MC1 停 → TR2 時間到 → MC2 停，MC1 再動，一直交替。</li><li>TR1 用 <span class="pin">8-6</span>（時間到才閉合）；TR2 用 <span class="pin">8-5</span>（時間到就打開）。</li><li>互鎖：MC1 那一路串 MC2 <span class="pin">61-62</span>。</li><li>R：MC1 <span class="pin">83-84</span>、MC2 <span class="pin">83-84</span> 並聯（任一台運轉就亮）；G：MC1 <span class="pin">71-72</span> 串 MC2 <span class="pin">71-72</span>（兩台都停才亮）。</li><li>兩個 TH-RY：a 接 a；TH-RY1 的 c 接 TH-RY2 的 b（兩個 <span class="pin">c-b</span> 串起來）。</li><li>任一台過載 → 全部停，BZ 響。</li></ol>
+</section>
+<section class="block check">
+<h2>送電後應該看到</h2>
+<ul><li>送電：G 亮。</li><li>按 PB1：M1 轉，R 亮、G 熄。</li><li>TR1 時間到：換 M2 轉，M1 停。</li><li>TR2 時間到：M2 停，M1 再轉，一直循環。</li><li>按 PB2：全部停，G 亮。</li><li>任一台過載：全部停，BZ 響。</li></ul>
+</section>
+<section class="block warn">
+<h2>易錯點</h2>
+<ul><li>TR 接點用錯：TR1 要用 <span class="pin">8-6</span>、TR2 要用 <span class="pin">8-5</span>。</li><li>兩個 TH-RY 沒有串起來，一台過載時另一台不會停。</li></ul>
+</section>
+<section class="block notes" data-key="q04"><h2>筆記</h2><div class="notes-web"><p class="notes-hint">筆記只存在這支手機，清除瀏覽器資料會不見。</p><ul class="notes-list"></ul><label class="sr" for="note-q04">新增筆記</label><textarea id="note-q04" class="notes-input" rows="3" placeholder="寫下自己的提醒，例如：這題我常忘記接 E3"></textarea><button type="button" class="btn notes-add">新增筆記</button><p class="notes-msg" role="status"></p></div><div class="notes-paper" aria-hidden="true"><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div></div></section>
+<p class="print-foot"><span>⚠️ 術科考場不能帶手機，手機響就不及格，進場前關機交出</span>　｜　<span>非官方資料，以技能檢定中心當年度公告的試題為準</span>　｜　<span>更新 2026-12-06</span>　｜　<span>第四題 背面</span></p>
+</div>
+</article><p class="print-tools"><button type="button" class="btn" onclick="window.print()">🖨️ 列印這頁（B5 正反兩頁）</button><a href="print.html">或一次印全部</a><a href="print-a4.html">只有 A4 紙？印好再剪</a></p><p class="paper-notice"><b>⚠️ 列印注意事項：</b>紙張要選「JIS B5」：有些印表機把 B5 分成 JIS（182×257）和 ISO（176×250）兩種，請選 JIS B5，縮放選 100%。如果只有 ISO B5，內容會縮小大約 3%，不影響閱讀。</p><nav class="pager"><a href="q03.html">← 第三題</a><a href="q05.html">第五題 →</a></nav>
+</main>
+<footer class="site-footer"><p class="not-official">非官方資料，以技能檢定中心當年度公告的試題為準</p><p>試題版本：依試題編號 00700-930301-10（修訂日期 102 年 11 月 23 日、105 年 10 月 30 日）整理。</p><p>內容更新日期：2026-12-06</p><p>作者：Johnny Lin 林軒億</p><p class="offline-state" role="status"></p><div class="report"><img src="img/line-qr.svg" width="132" height="132" alt="LINE 回報 QR code"><p>發現錯誤請回報：<br><a href="https://line.me/ti/p/LGwGNJpxBQ" rel="noopener">加 LINE 告訴我</a></p></div></footer>
+</body>
+</html>

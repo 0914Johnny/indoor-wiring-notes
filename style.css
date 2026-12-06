@@ -1,0 +1,316 @@
+/* 室內配線丙級術科精華網頁：樣式（手機優先） */
+:root {
+  --bg: #f6f7f9;
+  --card: #ffffff;
+  --ink: #1b1f24;
+  --muted: #5b6470;
+  --line: #dfe3e8;
+  --brand: #1d4e89;
+  --brand-soft: #e6eef8;
+  --key: #1d4e89;
+  --check: #1f7a4d;
+  --check-soft: #e5f4ec;
+  --warn: #b4441c;
+  --warn-soft: #fbece5;
+  --alert-bg: #fff3c4;
+  --alert-ink: #5c4300;
+  --pin-bg: #eef1f5;
+  --pin-ink: #1b1f24;
+  color-scheme: light dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #14171b;
+    --card: #1d2127;
+    --ink: #e8ebef;
+    --muted: #a3abb5;
+    --line: #333a43;
+    --brand: #8fb8ea;
+    --brand-soft: #22303f;
+    --key: #8fb8ea;
+    --check: #6fcf9c;
+    --check-soft: #1b2e24;
+    --warn: #f0997a;
+    --warn-soft: #34221b;
+    --alert-bg: #3b3214;
+    --alert-ink: #ffe08a;
+    --pin-bg: #2a3038;
+    --pin-ink: #e8ebef;
+  }
+}
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: -apple-system, "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+  font-size: 18px;
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+}
+a { color: var(--brand); }
+
+/* 頂端列 */
+.top {
+  position: sticky; top: 0; z-index: 5;
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 10px 16px;
+  background: var(--brand); color: #fff;
+}
+@media (prefers-color-scheme: dark) { .top { background: #22344a; } }
+.top .home { color: #fff; text-decoration: none; font-weight: 700; }
+.top .where { font-size: 15px; opacity: .9; }
+
+.alert {
+  margin: 0; padding: 10px 16px;
+  background: var(--alert-bg); color: var(--alert-ink);
+  font-weight: 700; font-size: 16px; line-height: 1.5;
+}
+.disclaimer {
+  margin: 0; padding: 6px 16px 0;
+  color: var(--muted); font-size: 14px;
+}
+
+main { max-width: 760px; margin: 0 auto; padding: 8px 16px 24px; }
+h1 { font-size: 26px; line-height: 1.35; margin: 12px 0 8px; }
+.intro { color: var(--muted); margin: 0 0 16px; }
+
+/* 首頁目錄 */
+.common-link {
+  display: block; padding: 14px 16px; margin: 0 0 16px;
+  background: var(--brand-soft); border-radius: 12px;
+  text-decoration: none; color: var(--ink);
+  border-left: 6px solid var(--brand);
+}
+.common-link b { display: block; font-size: 19px; color: var(--brand); }
+.common-link small, .toc small { display: block; font-size: 15px; color: var(--muted); line-height: 1.55; }
+.toc { list-style: none; padding: 0; margin: 0; }
+.toc li { margin: 0 0 10px; }
+.toc a {
+  display: flex; gap: 12px; align-items: flex-start;
+  padding: 12px 14px; background: var(--card);
+  border: 1px solid var(--line); border-radius: 12px;
+  text-decoration: none; color: var(--ink);
+}
+.toc .no {
+  flex: 0 0 34px; height: 34px; border-radius: 50%;
+  background: var(--brand); color: #fff;
+  display: grid; place-items: center; font-weight: 700; font-size: 16px;
+}
+@media (prefers-color-scheme: dark) { .toc .no { color: #14171b; } }
+.toc b { font-size: 18px; }
+
+/* 題目頁 */
+.qno { margin: 12px 0 0; color: var(--brand); font-weight: 700; font-size: 16px; }
+.question h1 { margin-top: 2px; }
+.lead {
+  font-size: 18px; margin: 0 0 14px; padding: 12px 14px;
+  background: var(--card); border: 1px solid var(--line); border-radius: 12px;
+}
+.diagram { margin: 0 0 18px; }
+.diagram img {
+  display: block; width: 100%; height: auto;
+  background: #fff; border: 1px solid var(--line); border-radius: 8px;
+}
+.diagram figcaption { font-size: 14px; color: var(--muted); margin-top: 6px; }
+
+/* 內容區塊 */
+.block {
+  background: var(--card); border: 1px solid var(--line);
+  border-radius: 12px; padding: 4px 16px 10px; margin: 0 0 14px;
+  border-top: 5px solid var(--key);
+}
+.block.check { border-top-color: var(--check); }
+.block.warn { border-top-color: var(--warn); }
+.block.order { border-top-color: var(--brand); }
+.block h2 { font-size: 20px; margin: 12px 0 6px; }
+.block.check h2 { color: var(--check); }
+.block.warn h2 { color: var(--warn); }
+.block.key h2, .block.order h2 { color: var(--key); }
+.block ol, .block ul { margin: 0; padding-left: 1.4em; }
+.block li { margin: 0 0 8px; }
+.block p { margin: 6px 0; }
+.block.warn li::marker { color: var(--warn); }
+.block.check li::marker { color: var(--check); }
+
+/* 配線順序：一步一格 */
+ol.flow { list-style: none; padding: 0; counter-reset: s; display: flex; flex-wrap: wrap; gap: 8px; margin: 6px 0 4px; }
+ol.flow li {
+  counter-increment: s; margin: 0;
+  background: var(--brand-soft); border-radius: 999px; padding: 4px 12px 4px 6px; font-size: 16px;
+}
+ol.flow li::before {
+  content: counter(s); display: inline-grid; place-items: center;
+  width: 24px; height: 24px; margin-right: 6px; border-radius: 50%;
+  background: var(--brand); color: #fff; font-size: 14px; font-weight: 700;
+}
+@media (prefers-color-scheme: dark) { ol.flow li::before { color: #14171b; } }
+
+/* 接點編號小標籤 */
+.pin {
+  display: inline-block; padding: 0 5px; border-radius: 5px;
+  background: var(--pin-bg); color: var(--pin-ink);
+  font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  font-size: .92em; line-height: 1.45; white-space: nowrap;
+}
+
+/* 上一題／下一題 */
+.pager { display: flex; justify-content: space-between; gap: 12px; margin: 20px 0 0; }
+.pager a {
+  flex: 1 1 0; text-align: center; padding: 12px 8px;
+  background: var(--card); border: 1px solid var(--line); border-radius: 12px;
+  text-decoration: none; font-weight: 700;
+}
+.pager span { flex: 1 1 0; }
+
+/* 頁尾 */
+.site-footer {
+  max-width: 760px; margin: 0 auto; padding: 16px 16px 40px;
+  border-top: 1px solid var(--line);
+  color: var(--muted); font-size: 14px; line-height: 1.6;
+}
+.site-footer p { margin: 4px 0; }
+.site-footer .not-official { font-weight: 700; color: var(--ink); }
+.report { display: flex; gap: 14px; align-items: center; margin-top: 12px; }
+.report img { width: 132px; height: 132px; background: #fff; border-radius: 6px; padding: 4px; }
+.report p { font-size: 16px; color: var(--ink); }
+
+/* 平板以上：題目正面兩欄不必要，維持單欄、字稍大 */
+@media (min-width: 720px) {
+  body { font-size: 19px; }
+  h1 { font-size: 30px; }
+}
+
+/* ---------- 按鈕 ---------- */
+.btn {
+  font: inherit; font-size: 17px; font-weight: 700;
+  padding: 10px 18px; border-radius: 10px; border: 0;
+  background: var(--brand); color: #fff; cursor: pointer;
+}
+@media (prefers-color-scheme: dark) { .btn { color: #14171b; } }
+.btn.small { font-size: 15px; padding: 6px 14px; }
+.btn.ghost { background: transparent; color: var(--brand); border: 1px solid var(--line); }
+.btn.danger { background: var(--warn); }
+.btn:disabled { opacity: .5; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+
+/* ---------- 網頁筆記 ---------- */
+.notes h2 { color: var(--muted); }
+.notes { border-top-color: var(--muted); }
+.notes-hint { font-size: 14px; color: var(--muted); }
+.block .notes-list { list-style: none; padding: 0; margin: 0 0 10px; }
+.note { border: 1px solid var(--line); border-radius: 10px; padding: 8px 12px; margin: 0 0 8px; }
+.note-text { white-space: pre-wrap; margin: 0; }
+.note-meta { font-size: 14px; color: var(--muted); margin: 2px 0 6px; }
+.note-tools { display: flex; gap: 8px; }
+.notes-input {
+  display: block; width: 100%; font: inherit; font-size: 17px;
+  padding: 8px 10px; margin: 0 0 8px; border-radius: 10px;
+  border: 1px solid var(--line); background: var(--bg); color: var(--ink);
+}
+.notes-msg { font-size: 14px; color: var(--check); min-height: 1em; }
+.offline-state { color: var(--check); font-weight: 700; }
+.paper-notice {
+  margin: 10px 0 0; padding: 10px 14px; border-radius: 10px;
+  background: var(--alert-bg); color: var(--alert-ink); font-size: 15px; line-height: 1.6;
+}
+.print-tools { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin: 18px 0 0; }
+
+/* 只在列印出現的東西 */
+.print-foot, .print-title, .lead-back, .notes-paper, .crop, .crop-hint { display: none; }
+
+/* 全部列印頁：螢幕預覽 */
+.print-guide { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 4px 16px 8px; margin: 12px 0 18px; }
+.print-guide ol { padding-left: 1.4em; }
+.print-all .sheet { border-top: 3px dashed var(--line); padding-top: 8px; margin-top: 18px; }
+
+/* ---------- B5 列印 ---------- */
+@page { size: 182mm 257mm; margin: 10mm; }
+@media print {
+  :root {
+    --bg: #fff; --card: #fff; --ink: #000; --muted: #333; --line: #999;
+    --brand: #1d4e89; --key: #1d4e89; --check: #1f6b44; --warn: #a33a14;
+    --pin-bg: #fff; --pin-ink: #000; --brand-soft: #fff;
+  }
+  html, body { background: #fff; color: #000; }
+  body { font-size: 9.6pt; line-height: 1.42; }
+  .top, .alert, .disclaimer, .pager, .paper-notice, .site-footer, .print-tools, .print-guide,
+  .notes-web, .diagram figcaption, .intro { display: none !important; }
+  main { max-width: none; padding: 0; margin: 0; }
+  .print-all .sheet { border: 0; padding: 0; margin: 0; }
+
+  .face {
+    display: flex; flex-direction: column;
+    min-height: 234mm;
+    break-after: page; page-break-after: always;
+  }
+  .print-foot {
+    display: block; margin: 2mm 0 0; padding-top: 1.5mm;
+    border-top: .3mm solid #999; font-size: 7.5pt; color: #333; line-height: 1.3;
+  }
+  .face > .print-foot { margin-top: auto; }
+  .print-foot span { white-space: nowrap; }
+
+  /* 正面：只有題號、題名和轉 90 度放大的電路圖（一句話與提醒列都在背面，2026-12-06 Johnny 指定） */
+  .qno { font-size: 10pt; margin: 0; }
+  h1, .question h1 { font-size: 15pt; margin: 0 0 1.5mm; }
+  .lead { font-size: 10.5pt; padding: 2mm 3mm; margin: 0 0 2mm; border: .3mm solid #999; border-radius: 2mm; }
+  .face.front .lead { display: none; }
+  .lead-back { display: block; }
+  /* 電路圖轉 90 度：直的最多 213 mm、橫的最多 161 mm（內容寬 162 mm） */
+  .question .diagram { position: relative; height: 213mm; margin: 0; }
+  .question .diagram a { display: block; }
+  .question .diagram img {
+    position: absolute; left: 50%; top: 50%;
+    width: var(--print-w, 200mm); height: auto; max-width: none; /* 每題依圖的比例算，見 產生網頁.py 的 print_diagram_mm */
+    transform: translate(-50%, -50%) rotate(-90deg);
+    border: 0; border-radius: 0;
+  }
+
+  /* 背面：重點＋筆記格線 */
+  .print-title { display: block; font-size: 11pt; font-weight: 700; margin: 0 0 1.5mm; color: var(--brand); }
+  .block {
+    border: .3mm solid #999; border-top-width: 1.2mm; border-radius: 2mm;
+    padding: .5mm 3mm 1.5mm; margin: 0 0 2mm; break-inside: avoid;
+  }
+  .block h2 { font-size: 10.5pt; margin: 1mm 0 .5mm; }
+  .block li { margin: 0 0 .6mm; }
+  .block p { margin: .5mm 0; }
+  .pin { border: .2mm solid #999; padding: 0 .8mm; font-size: .9em; line-height: 1.25; }
+  ol.flow { gap: 1.5mm; }
+  ol.flow li { border: .2mm solid #999; padding: .3mm 2mm .3mm .8mm; font-size: 9.6pt; }
+  ol.flow li::before { width: 4mm; height: 4mm; font-size: 7.5pt; color: #fff; }
+
+  .notes { flex: 1 1 0; display: flex; flex-direction: column; min-height: 30mm; margin-bottom: 0; }
+  .notes h2 { margin-bottom: 0; }
+  .notes-paper { display: block; flex: 1 1 0; min-height: 0; overflow: hidden; }
+  .notes-paper .ln { height: 8mm; border-bottom: .25mm solid #bbb; }
+}
+
+/* ---------- A4 印好再剪：B5 內容放在 A4 正中間 ---------- */
+/* A4 210×297，B5 182×257 → 左右各留 14 mm、上下各留 20 mm；再往內 10 mm 是原本 B5 的邊界 */
+@page a4 { size: 210mm 297mm; margin: 0; }
+@media print {
+  .a4 .face {
+    page: a4; position: relative; box-sizing: border-box;
+    min-height: 294mm; padding: 30mm 24mm;
+  }
+  .a4 .crop { display: block; position: absolute; width: 0; height: 0; }
+  .a4 .crop::before, .a4 .crop::after { content: ""; position: absolute; border: 0 solid #000; }
+  .a4 .crop::before { width: 8mm; border-top-width: .25mm; top: 0; }   /* 橫線 */
+  .a4 .crop::after { height: 8mm; border-left-width: .25mm; left: 0; } /* 直線 */
+  .a4 .crop.tl { left: 14mm; top: 20mm; }
+  .a4 .crop.tr { left: 196mm; top: 20mm; }
+  .a4 .crop.bl { left: 14mm; top: 277mm; }
+  .a4 .crop.br { left: 196mm; top: 277mm; }
+  .a4 .crop.tl::before, .a4 .crop.bl::before { right: 2mm; }
+  .a4 .crop.tr::before, .a4 .crop.br::before { left: 2mm; }
+  .a4 .crop.tl::after, .a4 .crop.tr::after { bottom: 2mm; }
+  .a4 .crop.bl::after, .a4 .crop.br::after { top: 2mm; }
+  .a4 .crop-hint {
+    display: block; position: absolute; left: 0; right: 0; top: 7mm;
+    margin: 0; text-align: center; font-size: 8pt; color: #555;
+  }
+}
