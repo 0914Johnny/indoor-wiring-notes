@@ -1,7 +1,7 @@
 // 室配丙精華網頁：離線小幫手（service worker）
 // 這個檔案是範本，由 產生網頁.py 填入版本編號和檔案清單後存成 網頁/sw.js。
 // 版本編號跟著內容變：內容一改，手機會在下次有網路時換成新版本。
-const VERSION = "2026-12-07-9edef31e13";
+const VERSION = "2026-12-07-145d7f2081";
 const CACHE = "shipei-" + VERSION;
 const FILES = ["./", "app.js", "common.html", "img/line-qr.svg", "img/q01.png", "img/q02.png", "img/q03.png", "img/q04.png", "img/q05.png", "img/q06.png", "img/q07.png", "img/q08.png", "img/q09.png", "img/q10.png", "index.html", "print-a4.html", "print.html", "q01.html", "q02.html", "q03.html", "q04.html", "q05.html", "q06.html", "q07.html", "q08.html", "q09.html", "q10.html", "style.css"];
 
